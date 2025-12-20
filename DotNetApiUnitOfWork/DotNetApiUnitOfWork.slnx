@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../DotNetApiUnitOfWork.UnitTests/DotNetApiUnitOfWork.UnitTests.csproj" Id="b59fbb14-869a-4754-9b87-e6feda5f7704" />
+  <Project Path="DotNetApiUnitOfWork.csproj" />
+</Solution>
