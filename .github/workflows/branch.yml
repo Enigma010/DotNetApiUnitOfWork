@@ -19,12 +19,18 @@ jobs:
     - name: Setup .NET
       uses: actions/setup-dotnet@v4
       with:
-        dotnet-version: 8.0.x
+        dotnet-version: 10.0.x
     - name: Restore dependencies
       run: dotnet restore
     - name: Build
-      run: dotnet build --no-restore
+      run: |
+        cd DotNetApiUnitOfWork
+        dotnet build --no-restore
     - name: Publish
-      run: dotnet publish
+      run: |
+        cd DotNetApiUnitOfWork
+        dotnet publish
     - name: Test
-      run: dotnet test --no-build --verbosity normal
+      run: |
+        cd DotNetApiUnitOfWork
+        dotnet test --no-build --verbosity normal
