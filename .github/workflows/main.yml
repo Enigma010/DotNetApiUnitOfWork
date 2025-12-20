@@ -23,10 +23,18 @@ jobs:
     - name: Restore dependencies
       run: dotnet restore
     - name: Build
-      run: dotnet build --no-restore
+      run: |
+        cd DotNetApiUnitOfWork
+        dotnet build --no-restore
     - name: Publish
-      run: dotnet publish
+      run: |
+        cd DotNetApiUnitOfWork
+        dotnet publish
     - name: Test
-      run: dotnet test --no-build --verbosity normal
+      run: |
+        cd DotNetApiUnitOfWork
+        dotnet test --no-build --verbosity normal
     - name: Create packages
-      run: dotnet nuget push "bin/Release/DotNetApiUnitOfWork.3.0.1.nupkg" --api-key $GITHUBCFG_PAT --source "github" --skip-duplicate
+      run: |
+        cd DotNetApiUnitOfWork
+        dotnet nuget push "bin/Release/DotNetApiUnitOfWork.3.0.1.nupkg" --api-key $GITHUBCFG_PAT --source "github" --skip-duplicate
