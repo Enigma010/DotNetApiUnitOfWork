@@ -29,4 +29,4 @@ jobs:
     - name: Test
       run: dotnet test --no-build --verbosity normal
     - name: Create packages
-      run: dotnet nuget push "bin/Release/DotNetApiUnitOfWork.3.0.0.nupkg" --api-key $GITHUBCFG_PAT --source "github" --skip-duplicate
+      run: dotnet nuget push "bin/Release/DotNetApiUnitOfWork.3.0.1.nupkg" --api-key $GITHUBCFG_PAT --source "github" --skip-duplicate
