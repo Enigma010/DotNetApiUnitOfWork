@@ -39,4 +39,4 @@ jobs:
     - name: Create packages
       run: |
         cd DotNetApiUnitOfWork
-        dotnet nuget push "bin/Release/DotNetApiUnitOfWork.3.0.1.nupkg" --api-key $GITHUBCFG_PAT --source "github" --skip-duplicate
+        dotnet nuget push "bin/Release/DotNetApiUnitOfWork.3.0.2.nupkg" --api-key $GITHUBCFG_PAT --source "github" --skip-duplicate
